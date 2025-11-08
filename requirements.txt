@@ -1,0 +1,9 @@
+streamlit>=1.36
+pandas
+numpy
+scikit-learn
+joblib
+onnxruntime
+matplotlib
+plotly
+requests
