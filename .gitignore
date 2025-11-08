@@ -1,0 +1,21 @@
+# Ignore raw data and model binaries
+data_samples/*
+!data_samples/*.py        # keep small helper scripts
+models/activity_onnx/model.pt
+models/activity_onnx/model.onnx
+
+# Python + build caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+
+# Streamlit cache
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# Virtual environments
+venv/
+.env/
